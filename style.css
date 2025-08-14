@@ -1,0 +1,287 @@
+*{
+    margin: 0px;
+     font-family: "PT Serif", serif;
+     box-sizing: border-box;
+}
+#container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.logo{
+    width: 300px;
+}
+
+.list-items{
+    list-style: none; 
+    display: inline;
+    margin: 0px 20px;
+}
+
+.links{
+    text-decoration: none;
+    color: black;
+    font-weight: 800;
+    font-size: 20px;
+}
+.links:hover{
+    /* mouse elementinte mukallil varumbo change varan */
+     text-decoration: underline;    
+    color: red;
+}
+
+.homecontents{
+    margin: 13% 0px 0px 8%;
+}
+
+#username{
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+#lname{
+    color: orange;
+}
+
+#userdetails{
+    line-height: 1.2;
+    font-size: 20px;
+}
+#download{
+text-decoration: none;
+background-color: black;
+color: white;
+border-radius: 10px;
+padding: 10px;
+margin-top: 30px;
+display: inline-block;
+}
+
+.homeimages{
+    /* ivide width half or less than half kodukkendath-which is > 50%  */
+width: 45%;
+height: 75%;
+position: absolute; 
+right: 30px;
+bottom: 0px;
+
+}
+
+.group1{
+position: absolute;
+height: 100%; 
+bottom: 0px;
+left: 50%;
+transition: bottom 1s, left 2s;
+transform: translateX(-50%);
+
+}
+
+.homeimages:hover #bg{
+    bottom: 80px;
+
+}
+
+.homeimages:hover #gurl{
+left: 40%;
+}
+
+#about{
+    margin: 20% 8% 0px 8%;
+}
+
+.sectionhead{
+    text-align: center;
+}
+
+.mainhead{
+    font-size: 30px;
+
+}
+
+.subhead{
+    font-size: 20px;
+    color: green;
+}
+
+.aboutbody{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        margin-top: 25px;
+        gap: 50px;
+        align-items: center;
+}
+.aboutimg>img{
+    width: 80%;
+}
+.aboutContent {
+font-size: 20px;
+text-align: justify;
+}
+.information{
+    margin-top: 1.3rem;
+}
+.infobox{
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+
+}
+
+.infobox>span{
+    margin-left: 1rem;
+}
+
+#skills{
+    margin: 8% 8% 0px 8%;
+}
+
+.skillContent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10rem;
+    margin-top: 60px;
+    align-items: center;
+}
+
+#skillimg{
+    width: 100%;
+}
+
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:1rem 0px ;
+    position: relative;
+}
+
+.baseHead,.barPercent{
+    font-size: 1.2rem;
+    /* or font-size:20px (if pixel value ill kodukkanath enkil ) */
+    font-weight:600 ;
+}
+
+.baseBar{
+    height:0.5rem; 
+    width:100%;
+    background-color: black;
+border-radius: 10px;
+position: absolute;
+bottom: 0px;
+}
+
+.htmlbar{
+    width: 92%;
+    background-color: orange;
+}
+
+.cssbar{
+    background-color: orange;
+    width: 90%;
+}
+
+.reactbar{
+    background-color: orange;
+    width: 88%;
+}
+
+.jsbar{
+    background-color: orange;
+    width: 85%;
+}
+
+#contacts{
+    margin: 5% 8%;
+}
+
+.iconcollections{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4%;
+}
+
+.icon{
+    /* font-size: 2rem; */
+    height: 60px;
+    width: 60px;
+    /* border: solid; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+
+}
+
+
+.icon:hover{
+    background-image: linear-gradient(to bottom right,white,pink,orange,lightblue);
+}
+
+.brands{
+font-size: 30px;
+color: black;
+}
+.icon:hover .brands{
+    color: white;
+animation: rotate 3s;
+}
+
+@keyframes rotate {
+    0%{
+        transform: rotate(30deg);
+        
+    }
+    20%{
+        transform: rotate(-30deg);
+    }
+    40%{
+        transform: rotate(30deg);
+    }
+    60%{
+        transform: rotate(-30deg);
+    }
+    80%{
+        transform: rotate(30deg);
+    }
+    100%{
+        transform: rotate(30deg);
+    }
+}
+
+footer{
+    margin: 8%;
+
+}
+#copyright {
+font-weight: 600;
+text-align: center;
+}
+.Uparrow{
+    float: right;
+margin: -40px 30px 30px 0px;
+
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar{
+    width:10px;
+    /* border-radius: 10px; */
+}
+::-webkit-scrollbar-thumb{
+    background-color: orange;
+    border-radius: 10px;
+}
